@@ -53,7 +53,7 @@ function rdfAnnotateSkosTerms(config, document, utils) {
 					  heading.appendChild(span);
 					}
 				}
-				const p = term.querySelector('p:not(.note)');
+				const p = term.querySelector('p:not(.note):not(.synonym)');
 				if (p) {
 					p.setAttribute('property', 'skos:definition');
 				}
