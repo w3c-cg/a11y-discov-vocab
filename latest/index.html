@@ -2,11 +2,12 @@
 <html lang="en-US">
 	<head>
 		<meta charset="utf-8">
+		<meta http-equiv="refresh" content="0; url=https://www.w3.org/community/reports/a11y-discov-vocab/CG-FINAL-vocabulary-20261210/">
 		<title>Schema.org Accessibility Properties for Discoverability Vocabulary</title>
 			
 		<script>
-		    let latestVersion = "https://www.w3.org/community/reports/a11y-discov-vocab/CG-FINAL-vocabulary-20261210/";
-    		window.location = latestVersion + window.location.hash;
+			let latestVersion = document.querySelector('meta[http-equiv=refresh]').getAttribute('content').replace(/^[^=]+url=/i, '');
+			window.location.replace(latestVersion + window.location.hash);
 		</script>
 	</head>
 	<body>
